@@ -1,6 +1,5 @@
 | Placeholder | Replaces with |
 |:----------- | -------------:|
-| ([menu]) | player |
 | %play% | ▶ |
 | %copyright% | © |
 | %registered% | ® |

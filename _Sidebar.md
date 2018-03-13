@@ -6,8 +6,7 @@
 * Setup and usage
   * [Creating a menu](creating-a-menu)
   * [Main configuration](main-configuration)
-  * [Commands](commands)
-  * [Permissions](permissions)
+  * [Commands and permissions](commands)
   * [Translations](translations)
 
 ### Developer's guide

@@ -1,3 +1,5 @@
+HolographicMenus supports [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+
 | Placeholder | Replaces with |
 |:----------- | -------------:|
 | %play% | ▶ |

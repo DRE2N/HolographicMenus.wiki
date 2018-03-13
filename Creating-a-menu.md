@@ -1,3 +1,5 @@
+To create a menu, all you need to do is adding a new file at _plugins/HolographicMenus/menus_. A menu script named for example _mymenu.yml_ can be opened in game with /m mymenu.
+
 ```
 # PRIVATE If just the menu opener is supposed to see it
 # PUBLIC If anyone may see it

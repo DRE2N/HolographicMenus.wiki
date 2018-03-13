@@ -5,6 +5,7 @@
   * [Changelog](changelog)
 * Setup and usage
   * [Creating a menu](creating-a-menu)
+  * [Placeholders](placeholders)
   * [Main configuration](main-configuration)
   * [Commands and permissions](commands)
   * [Translations](translations)

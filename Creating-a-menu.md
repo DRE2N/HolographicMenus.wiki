@@ -1,4 +1,4 @@
-To create a menu, all you need to do is adding a new file at _plugins/HolographicMenus/menus_. A menu script named for example _mymenu.yml_ can be opened in game with /m mymenu.
+To create a menu, all you need to do is adding a new file at _plugins/HolographicMenus/menus_. A menu script named for example _mymenu.yml_ can be opened in game with /m mymenu if te player has the permission _holographicmenus.menu.mymenu_.
 
 ```
 # PRIVATE If just the menu opener is supposed to see it
@@ -31,6 +31,8 @@ menuPages:
         type: BUTTON
 # The command to execute when the button is punched.
         command: say WOOOOHOOOOOOO
+# The permission a player needs to see the button.
+        permission: menu.click
         x: 0.0
         y: 0.1
   2:

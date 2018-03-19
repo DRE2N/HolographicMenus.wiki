@@ -30,6 +30,7 @@ menuPages:
         label: "&4[ GIVE ITEM ]"
         type: BUTTON
 # The command to execute when the button is punched.
+# %v[number]% will be replaced with input fetched from the chat afterwards.
         command: "give %v1% %v2% %v3%"
 # The messages to send to the player to ask for chat input
         variableMessages:

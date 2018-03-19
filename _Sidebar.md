@@ -14,4 +14,3 @@
 * [License](../blob/master/LICENSE)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/hm/)
-* [Contributions](contributions)

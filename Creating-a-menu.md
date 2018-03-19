@@ -27,14 +27,6 @@ menuPages:
 # How high the button shall appear relatively to the eye direction.
         y: 0.4
       2:
-        label: "&4[ CLICK ]"
-        type: BUTTON
-        command: say WOOOOHOOOOOOO
-        permission: menu.click
-        x: 0.0
-        y: 0.1
-
-      2:
         label: "&4[ GIVE ITEM ]"
         type: BUTTON
 # The command to execute when the button is punched.

@@ -29,8 +29,26 @@ menuPages:
       2:
         label: "&4[ CLICK ]"
         type: BUTTON
-# The command to execute when the button is punched.
         command: say WOOOOHOOOOOOO
+        permission: menu.click
+        x: 0.0
+        y: 0.1
+
+      2:
+        label: "&4[ GIVE ITEM ]"
+        type: BUTTON
+# The command to execute when the button is punched.
+        command: "give %v1% %v2% %v3%"
+# The messages to send to the player to ask for chat input
+        variableMessages:
+# Refers to %v1%
+          - "&ePlease enter the receiver of the item to give."
+# Refers to %v2%
+          - "&ePlease enter the type of the item to give."
+# ...and so on
+          - "&ePlease enter the amount of the item to give."
+# Shall the menu be closed when the button is touched?
+        closeMenu: true
 # The permission a player needs to see the button.
         permission: menu.click
         x: 0.0
@@ -65,8 +83,9 @@ staticButtons:
     y: -0.5
   4:
     label: "&a[CLOSE]"
-    type: CLOSE
+    type: BUTTON
     sound: ui.button.click
+    closeMenu: true
     x: 0.0
     y: -0.2
 distance: 1.75

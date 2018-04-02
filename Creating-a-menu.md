@@ -5,6 +5,9 @@ To create a menu, all you need to do is adding a new file at _plugins/Holographi
 # PUBLIC If anyone may see it
 type: PRIVATE
 
+# If the menu should follow the player when he moves (true by default).
+followingOnMove: true
+
 # The content of this section will change depending on the opened menu page.
 # Take care of the indents.
 menuPages:

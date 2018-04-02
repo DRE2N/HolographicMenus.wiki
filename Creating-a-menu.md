@@ -23,7 +23,6 @@ menuPages:
 # LAST_PAGE = Switchs to the last of all menu pages.
 # PREVIOUS_PAGE = Switchs to the previous menu page.
 # NEXT_PAGE = Swtichs to the next menu page.
-# CLOSE = Closes the menu.
         type: TITLE
 # The how far on the right the button shall appear relatively to the eye direction.
         x: 0.0

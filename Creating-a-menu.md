@@ -24,7 +24,7 @@ menuPages:
         # PREVIOUS_PAGE = Switchs to the previous menu page.
         # NEXT_PAGE = Swtichs to the next menu page.
         type: TITLE
-        # The how far on the right the button shall appear relatively to the eye direction.
+        # How far on the right the button shall appear relatively to the eye direction.
         x: 0.0
         # How high the button shall appear relatively to the eye direction.
         y: 0.4

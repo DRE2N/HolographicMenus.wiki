@@ -104,4 +104,10 @@ staticButtons:
 
 # The distance between the player's location and where the button shall appear.
 distance: 1.75
+
+# How many degrees a player may turn until the menu follows the movement.
+# This is useful if you have buttons that use an X value higher or lower than 0.
+# If you do not use buttons that do so, the rotation tolerance should be set to 0
+# because lower values lead to noticeably smoother movement.
+rotationTolerance: 25
 ```

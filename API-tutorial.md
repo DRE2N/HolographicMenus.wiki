@@ -16,3 +16,5 @@
         </repository>
     </repositories>
 ```
+
+An example plugin can be found [here](https://github.com/DRE2N/HolographicMenus-Example/blob/master/src/main/java/de/erethon/holographicmenus/example/HMExample.java).

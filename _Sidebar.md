@@ -12,4 +12,4 @@
 ### Developer's guide
 * [License](../blob/master/LICENSE)
 * [API tutorial](api-tutorial)
-* [JavaDoc](http://feuerstern.bplaced.net/javadocs/hm/)
+* [JavaDoc](http://erethon.de/javadocs/holographicmenus/)

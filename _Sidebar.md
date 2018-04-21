@@ -8,6 +8,7 @@
   * [Placeholders](placeholders)
   * [Main configuration](main-configuration)
   * [Commands and permissions](commands)
+  * [Troubleshooting and FAQ](faq)
 
 ### Developer's guide
 * [License](../blob/master/LICENSE)

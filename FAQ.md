@@ -8,3 +8,6 @@ This is most likely caused by an erroneous setup. If you copy / pasted the wiki 
         # The permission a player needs to see the button.
         permission: menu.click
 ```
+
+## My public menu doesn't follow players even though I set followingOnMove to true!
+Public menus aren't attributable to players and therefore don't follow anyone.
